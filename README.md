@@ -97,6 +97,11 @@ cd win-not-update
 ```powershell
 .\Install-Autostart.ps1
 
+OU como adminstrador
+
+```powershell
+PowerShell -ExecutionPolicy Bypass -File "C:\pasta\PowerUpdateAdmin-Tray.ps1"
+
 🔐 How it works
 Checks administrator privileges
 Validates system write access
