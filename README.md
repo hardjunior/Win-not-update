@@ -141,6 +141,28 @@ Logs include:
 
 ---
 
+## 📝 Error
+
+Você pode verificar a política atual:
+
+Get-ExecutionPolicy
+
+Se retornar Restricted ou AllSigned, execute o script apenas para a sessão atual:
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+Depois tente novamente:
+
+.\PowerUpdateAdmin-Install.ps1
+
+Ou execute diretamente:
+
+powershell.exe -ExecutionPolicy Bypass -File .\PowerUpdateAdmin-Install.ps1
+
+Também pode ser necessário desbloquear o arquivo baixado da internet:
+
+Unblock-File .\PowerUpdateAdmin-Install.ps1
+
 ## 🧠 Design Philosophy
 
 This tool is built with:
